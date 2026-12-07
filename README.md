@@ -13,7 +13,7 @@
 [![DOI](https://zenodo.org/badge/347520773.svg)](https://zenodo.org/badge/latestdoi/347520773)
 
 
-Nexus Pipeline for analyzing the effects of baryonic matter on cosmological structures in IllustrisTNG simulations. 
+Nexus Pipeline for analyzing the effects of baryonic matter on cosmological structures in IllustrisTNG simulations. This code is an open source version of the NEXUS/NEXUS+ algorithm described in [Cautun et al. 2013](https://academic.oup.com/mnras/article/429/2/1286/1038906).
 
 **NOTE:** If you prefer Python to Julia, I have made a python version of this code which is just as fast called [PyCosmoMMF](https://github.com/James11222/PyCosmoMMF).
 
